@@ -19,3 +19,9 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+# Gson lee los campos de estos modelos por nombre (reflexión):
+# si R8 los renombra, el login y las lista dejarían de funcionar.
+-keep class com.example.showstream.data.remote.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
